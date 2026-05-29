@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Notessqlite2</string>
+    <string name="note_title_placeholder">Note Title</string>
+    <string name="note_content_placeholder">Note content goes here. This is a preview of the note text...</string>
+    <string name="edit_button_description">Edit</string>
+    <string name="delete_button_description">Delete</string>
+</resources>
